@@ -1,0 +1,17 @@
+project:
+  name: Lowen_Project
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  annotated_output: outputs/annotated
+  json_output: outputs/json
+  models: models
+
+project1:
+  trailer_class: trailer_side
+  graphic_class: graphic_region
+  reference_class: reference_marker
+
+project2:
+  defect_class: weed_defect

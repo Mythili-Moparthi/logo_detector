@@ -1,0 +1,7 @@
+lenv/
+__pycache__/
+*.pyc
+outputs/
+models/
+.vscode/
+.DS_Store
